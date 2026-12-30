@@ -3,7 +3,7 @@
 A two-page Power BI dashboard that looks at where a retailer makes and loses money, and which regions have a returns problem.
 
 ![Sales overview](images/sales_overview.png)
-![Returns analysis](images/returns_analysis.png)
+![Returns analysis](images/return_overview.png)
 
 *The images are previews drawn from the same data and layout. Power BI's own rendering may look slightly different.*
 
